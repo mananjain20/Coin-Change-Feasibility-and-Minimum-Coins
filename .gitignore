@@ -1,0 +1,14 @@
+# Compiled binaries
+coin_change
+benchmark
+benchmark_v2
+validation
+greedy_check
+tests
+tempCodeRunnerFile
+tempCodeRunnerFile.cpp
+*.out
+*.exe
+
+# macOS
+.DS_Store
